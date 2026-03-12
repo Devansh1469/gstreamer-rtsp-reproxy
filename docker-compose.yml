@@ -1,0 +1,10 @@
+version: "3"
+
+services:
+  reproxy:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: rtsp-reproxy
+    network_mode: host
+    restart: always
